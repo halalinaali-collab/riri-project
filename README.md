@@ -1,8 +1,8 @@
-# Riri — 4 Products She Can Sell 💜
+# Riri — Products She Can Sell 💜
 
 Riri is an original character with **27 hand-drawn emotions** — from *friendly* and
 *silly* to *way too friendly* and *exploded!* This repo turns that artwork into
-**four ready-to-sell products**, plus a website to sell them from.
+**ready-to-sell products**, plus a website to sell them from.
 
 ![Riri emotions](products/01-sticker-pack/preview-sheet.png)
 
@@ -16,6 +16,7 @@ Riri is an original character with **27 hand-drawn emotions** — from *friendly
 | 2 | **[Printable Feelings Chart & Flashcards](products/02-printable-feelings-chart/)** | A "How Do You Feel Today?" poster + cut-out cards (A4 & Letter PDFs) | Etsy (instant download) | **$4–8** |
 | 3 | **[Print-on-Demand Merch](products/03-print-on-demand/)** | Mugs, t-shirts, totes & sticker sheets + mockups | Redbubble / Printful + Etsy | **$14+** |
 | 4 | **[Online Shop Website](products/04-online-shop/)** | A storefront that shows everything off with Buy buttons | GitHub Pages / Netlify (free) | — |
+| 5 | **[Kids' Planner](products/05-kids-planner/)** | An 11-page printable planner (mood tracker, weekly spreads, habits, gratitude…) | Etsy (instant download) | **$5–10** |
 
 Each product folder has its own **README with step-by-step selling instructions.**
 

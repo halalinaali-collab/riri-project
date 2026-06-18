@@ -32,6 +32,9 @@ def gather_assets():
     # printable poster thumbnail
     doc = fitz.open(os.path.join(R.PRODUCTS_DIR, "02-printable-feelings-chart", "feelings-chart_A4.pdf"))
     doc[0].get_pixmap(matrix=fitz.Matrix(1.3, 1.3)).save(os.path.join(ASSETS, "product-printable.png"))
+    # planner thumbnail (cover page)
+    pdoc = fitz.open(os.path.join(R.PRODUCTS_DIR, "05-kids-planner", "riri-kids-planner_A4.pdf"))
+    pdoc[0].get_pixmap(matrix=fitz.Matrix(1.3, 1.3)).save(os.path.join(ASSETS, "product-planner.png"))
 
 
 def hexc(name):
@@ -57,6 +60,9 @@ PRODUCTS = [
     dict(img="product-merch.png", title="Riri Merch",
          desc="Mugs, t-shirts, totes & sticker sheets — printed on demand and shipped to your door.",
          price="from $14", cta="Shop Merch", url="#"),
+    dict(img="product-planner.png", title="Riri Kids' Planner",
+         desc="An 11-page printable planner: mood tracker, weekly spreads, habits, gratitude & more (A4 & Letter PDFs).",
+         price="$8", cta="Buy on Etsy", url="#"),
 ]
 
 
